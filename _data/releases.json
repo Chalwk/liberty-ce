@@ -35,7 +35,7 @@
       "CE"
     ],
     "server": "MIX",
-    "thumbnail": null,
+    "thumbnail": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-bleed-it-out/liberty_bleed_it_out.jpg",
     "assets": [
       {
         "name": "liberty_bleed_it_out.zip",
