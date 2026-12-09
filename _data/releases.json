@@ -1,5 +1,29 @@
 [
   {
+    "id": 474612734,
+    "tag": "mix-liberty-bleed-it-out",
+    "name": "[MIX] Liberty Bleed It Out",
+    "body": "",
+    "prerelease": false,
+    "published_at": "2026-12-09T02:49:56Z",
+    "html_url": "https://github.com/Chalwk/liberty-ce/releases/tag/mix-liberty-bleed-it-out",
+    "games": [
+      "CE"
+    ],
+    "server": "MIX",
+    "thumbnail": null,
+    "assets": [
+      {
+        "name": "liberty_bleed_it_out.zip",
+        "size": 121192306,
+        "size_human": "116 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-bleed-it-out/liberty_bleed_it_out.zip",
+        "content_type": "application/x-zip-compressed"
+      }
+    ]
+  },
+  {
     "id": 397538809,
     "tag": "race-wpitest1-race",
     "name": "[RACE] WPI Test 1 Race",
@@ -785,7 +809,7 @@
         "name": "liberty_longest.zip",
         "size": 52688811,
         "size_human": "50 MB",
-        "download_count": 4,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-longest/liberty_longest.zip",
         "content_type": "application/zip"
       }
@@ -1073,7 +1097,7 @@
         "name": "liberty_battle_creek.zip",
         "size": 71985915,
         "size_human": "69 MB",
-        "download_count": 2,
+        "download_count": 3,
         "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-battle-creek/liberty_battle_creek.zip",
         "content_type": "application/zip"
       }
