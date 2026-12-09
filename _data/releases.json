@@ -1,5 +1,29 @@
 [
   {
+    "id": 475584264,
+    "tag": "liberty_butter",
+    "name": "[MIX] Liberty Butter",
+    "body": "",
+    "prerelease": false,
+    "published_at": "2026-12-09T17:41:57Z",
+    "html_url": "https://github.com/Chalwk/liberty-ce/releases/tag/liberty_butter",
+    "games": [
+      "CE"
+    ],
+    "server": "MIX",
+    "thumbnail": "https://github.com/Chalwk/liberty-ce/releases/download/liberty_butter/liberty_butter.jpg",
+    "assets": [
+      {
+        "name": "liberty_butter.zip",
+        "size": 20428336,
+        "size_human": "19 MB",
+        "download_count": 0,
+        "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/liberty_butter/liberty_butter.zip",
+        "content_type": "application/x-zip-compressed"
+      }
+    ]
+  },
+  {
     "id": 474612734,
     "tag": "mix-liberty-bleed-it-out",
     "name": "[MIX] Liberty Bleed It Out",
@@ -17,7 +41,7 @@
         "name": "liberty_bleed_it_out.zip",
         "size": 121192306,
         "size_human": "116 MB",
-        "download_count": 0,
+        "download_count": 2,
         "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-bleed-it-out/liberty_bleed_it_out.zip",
         "content_type": "application/x-zip-compressed"
       }
@@ -1049,7 +1073,7 @@
         "name": "liberty_city_fight.zip",
         "size": 27109969,
         "size_human": "26 MB",
-        "download_count": 1,
+        "download_count": 2,
         "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-city-fight/liberty_city_fight.zip",
         "content_type": "application/zip"
       }
@@ -1097,7 +1121,7 @@
         "name": "liberty_battle_creek.zip",
         "size": 71985915,
         "size_human": "69 MB",
-        "download_count": 3,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-battle-creek/liberty_battle_creek.zip",
         "content_type": "application/zip"
       }
