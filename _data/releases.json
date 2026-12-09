@@ -744,30 +744,6 @@
     ]
   },
   {
-    "id": 397537904,
-    "tag": "mix-liberty-sanctified",
-    "name": "[MIX] Liberty Sanctified",
-    "body": "Slayer, 25 kills",
-    "prerelease": false,
-    "published_at": "2026-09-27T06:36:55Z",
-    "html_url": "https://github.com/Chalwk/liberty-ce/releases/tag/mix-liberty-sanctified",
-    "games": [
-      "CE"
-    ],
-    "server": "MIX",
-    "thumbnail": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-sanctified/liberty_sanctified.jpg",
-    "assets": [
-      {
-        "name": "liberty_sanctified.zip",
-        "size": 56197262,
-        "size_human": "54 MB",
-        "download_count": 1,
-        "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-liberty-sanctified/liberty_sanctified.zip",
-        "content_type": "application/zip"
-      }
-    ]
-  },
-  {
     "id": 397537860,
     "tag": "mix-liberty-ratrace",
     "name": "[MIX] Liberty Ratrace",
