@@ -17,7 +17,7 @@
         "name": "liberty_butter.zip",
         "size": 20428336,
         "size_human": "19 MB",
-        "download_count": 0,
+        "download_count": 1,
         "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/liberty_butter/liberty_butter.zip",
         "content_type": "application/x-zip-compressed"
       }
@@ -576,30 +576,6 @@
     ]
   },
   {
-    "id": 397538175,
-    "tag": "mix-triduct",
-    "name": "[MIX] Triduct",
-    "body": "CTF, rox",
-    "prerelease": false,
-    "published_at": "2026-09-27T06:37:52Z",
-    "html_url": "https://github.com/Chalwk/liberty-ce/releases/tag/mix-triduct",
-    "games": [
-      "CE"
-    ],
-    "server": "MIX",
-    "thumbnail": "https://github.com/Chalwk/liberty-ce/releases/download/mix-triduct/triduct.jpg",
-    "assets": [
-      {
-        "name": "triduct.zip",
-        "size": 9966054,
-        "size_human": "9.5 MB",
-        "download_count": 1,
-        "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-triduct/triduct.zip",
-        "content_type": "application/zip"
-      }
-    ]
-  },
-  {
     "id": 397538140,
     "tag": "mix-trainingday",
     "name": "[MIX] Trainingday",
@@ -619,30 +595,6 @@
         "size_human": "5.3 MB",
         "download_count": 1,
         "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-trainingday/TrainingDay.zip",
-        "content_type": "application/zip"
-      }
-    ]
-  },
-  {
-    "id": 397538097,
-    "tag": "mix-oblivion",
-    "name": "[MIX] Oblivion",
-    "body": "CTF, all weaps",
-    "prerelease": false,
-    "published_at": "2026-09-27T06:37:34Z",
-    "html_url": "https://github.com/Chalwk/liberty-ce/releases/tag/mix-oblivion",
-    "games": [
-      "CE"
-    ],
-    "server": "MIX",
-    "thumbnail": "https://github.com/Chalwk/liberty-ce/releases/download/mix-oblivion/oblivion.jpg",
-    "assets": [
-      {
-        "name": "Oblivion.zip",
-        "size": 7970366,
-        "size_human": "7.6 MB",
-        "download_count": 1,
-        "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-oblivion/Oblivion.zip",
         "content_type": "application/zip"
       }
     ]
@@ -1128,30 +1080,6 @@
     ]
   },
   {
-    "id": 397537151,
-    "tag": "mix-h2-zanzibar-v3",
-    "name": "[MIX] H2 Zanzibar V3",
-    "body": "CTF, all weapons",
-    "prerelease": false,
-    "published_at": "2026-09-27T06:33:56Z",
-    "html_url": "https://github.com/Chalwk/liberty-ce/releases/tag/mix-h2-zanzibar-v3",
-    "games": [
-      "CE"
-    ],
-    "server": "MIX",
-    "thumbnail": "https://github.com/Chalwk/liberty-ce/releases/download/mix-h2-zanzibar-v3/h2_zanzibar_v3.jpg",
-    "assets": [
-      {
-        "name": "H2_Zanzibar_v3.zip",
-        "size": 36038490,
-        "size_human": "34 MB",
-        "download_count": 1,
-        "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-h2-zanzibar-v3/H2_Zanzibar_v3.zip",
-        "content_type": "application/zip"
-      }
-    ]
-  },
-  {
     "id": 397537128,
     "tag": "mix-delta-ruined",
     "name": "[MIX] Delta Ruined",
@@ -1171,30 +1099,6 @@
         "size_human": "12 MB",
         "download_count": 2,
         "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-delta-ruined/delta_ruined.zip",
-        "content_type": "application/zip"
-      }
-    ]
-  },
-  {
-    "id": 397537099,
-    "tag": "mix-abandonment",
-    "name": "[MIX] Abandonment",
-    "body": "KING, rox",
-    "prerelease": false,
-    "published_at": "2026-09-27T06:33:42Z",
-    "html_url": "https://github.com/Chalwk/liberty-ce/releases/tag/mix-abandonment",
-    "games": [
-      "CE"
-    ],
-    "server": "MIX",
-    "thumbnail": "https://github.com/Chalwk/liberty-ce/releases/download/mix-abandonment/abandonment.jpg",
-    "assets": [
-      {
-        "name": "Abandonment.zip",
-        "size": 7976952,
-        "size_human": "7.6 MB",
-        "download_count": 1,
-        "browser_download_url": "https://github.com/Chalwk/liberty-ce/releases/download/mix-abandonment/Abandonment.zip",
         "content_type": "application/zip"
       }
     ]
