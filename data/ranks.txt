@@ -1,241 +1,377 @@
-cucaconpelo;11;14;162;Recruit;1
+Uncany;0;2;0;Recruit;1
+Santrap;1;5;7;Recruit;1
 fifa;0;1;0;Recruit;1
 Linkpon;4;14;93;Recruit;1
 AJR;1;3;7;Recruit;1
-y!Gi;0;3;-15;Recruit;1
 asahi;68;69;1022;Recruit;1
 Might;21;0;343;Recruit;1
 Carlos_Pere;9;32;135;Recruit;1
 [x]fatal1ty;0;2;0;Recruit;1
-Desconocido;1;38;0;Recruit;1
-MataSete;0;2;0;Recruit;1
-SOLIS;467;699;7079;Apprentice;2
-walter;0;1;-2;Recruit;1
-_Mr Pigeon;38;15;845;Recruit;1
+£JESUS£OP;2;7;30;Recruit;1
 Naitsak;28;37;424;Recruit;1
-{LºEº}þig©;684;927;10121;Private;1
 ^Cboxxy;5;5;72;Recruit;1
-LIB-Perico;3223;4015;50843;General;4
-RusKY;0;3;0;Recruit;1
-Frank;2;13;20;Recruit;1
-FLoOd_LoRd;15;31;214;Recruit;1
-AA Battery;81;106;1158;Recruit;1
-O0O0O;0;1;0;Recruit;1
-Broomish;12;37;174;Recruit;1
-Cremoux;1;0;44;Recruit;1
-msalerno®;5;8;56;Recruit;1
-navidad;3;0;101;Recruit;1
-[ x3RR0R ];61;69;934;Recruit;1
-arti;75;140;1103;Recruit;1
-partycrashr;56;7;459;Recruit;1
-Hitman;41;33;641;Recruit;1
-7005-T6;51;67;760;Recruit;1
-Jacino BR;0;38;0;Recruit;1
-~RusoRiz~;235;130;3496;Apprentice;1
-BOT Perico;1;35;0;Recruit;1
-wjkdnqioqni;86;53;1336;Recruit;1
-_juice;26;0;243;Recruit;1
-Tu Madre;9;17;141;Recruit;1
--0-;44;32;634;Recruit;1
-Witcher;6;22;104;Recruit;1
-{L°E°}n@j;90;54;1344;Recruit;1
-Arti;146;211;2186;Recruit;1
-MINORRIX;12;30;174;Recruit;1
-AceDeltaX;44;27;651;Recruit;1
-ifree423;1;4;7;Recruit;1
-gato;2;10;22;Recruit;1
-Rookie333;0;1;-2;Recruit;1
-Jokerº;1;0;20;Recruit;1
-Malignus;2;1;30;Recruit;1
-someone;0;5;0;Recruit;1
-gunther;1;3;7;Recruit;1
-jewJitsu;34;24;545;Recruit;1
-HORUS;237;186;3469;Apprentice;1
-noobi;517;503;7866;Apprentice;2
-R-Fiyer;13;22;141;Recruit;1
-BlackDog;16;6;225;Recruit;1
-STHELIS;2;3;40;Recruit;1
-~NukeRussia;4;2;34;Recruit;1
-ELROLO_HPC;17;45;249;Recruit;1
-Ledesmita;1;0;18;Recruit;1
-MEH@dorito;88;35;606;Recruit;1
-Proxen;22;32;240;Recruit;1
 http~iori;5;1;80;Recruit;1
-boxxy;222;191;3300;Apprentice;1
-Hisspyr;0;1;0;Recruit;1
+RusKY;0;3;0;Recruit;1
+GiOvZ94;22;11;330;Recruit;1
+BGM003;23;26;324;Recruit;1
+!~TOTEM~!;120;79;1851;Recruit;1
+   ~FaTuM~;6;2;87;Recruit;1
+MINORRIX;113;95;1669;Recruit;1
 Crystal_blu;7;41;62;Recruit;1
-=puerco=;192;295;2660;Recruit;1
+navidad;3;0;101;Recruit;1
+Hernan;1;2;12;Recruit;1
+Khodary;3;5;45;Recruit;1
+partycrashr;56;7;459;Recruit;1
+angel2011;0;1;0;Recruit;1
+Zudoku;0;1;0;Recruit;1
+Saboteur;2;4;30;Recruit;1
+_juice;26;0;243;Recruit;1
+Witcher;6;22;104;Recruit;1
+Mr Culito;0;3;0;Recruit;1
+Wena kl;0;1;0;Recruit;1
+FunkerHPC;47;75;683;Recruit;1
+CHINGATUMAD;24;48;387;Recruit;1
+Pistolero®;4;4;57;Recruit;1
+someone;0;5;0;Recruit;1
+HaloX;0;2;0;Recruit;1
+Megagiga;7;3;105;Recruit;1
+PC-02;0;1;0;Recruit;1
+STHELIS;2;3;40;Recruit;1
+=FB=Carlos;0;4;0;Recruit;1
+CLIK TORIS;1;0;45;Recruit;1
+son goku;3;7;45;Recruit;1
+Kingping;22;8;307;Recruit;1
 Victor;5;5;72;Recruit;1
-!_Rock4;0;6;0;Recruit;1
 bob;10;5;150;Recruit;1
-jj;3;5;45;Recruit;1
-TORPE;280;145;4314;Apprentice;1
-Tooth Fairy;38;25;546;Recruit;1
-La Chupitos;43;64;609;Recruit;1
-Fercho;19;35;277;Recruit;1
+Haloss1;67;109;532;Recruit;1
 badd2;53;26;421;Recruit;1
 HolyFlameÂ®;21;55;218;Recruit;1
-Anónimo69;0;1;0;Recruit;1
 NanoGtz;7;11;105;Recruit;1
-^2??^7?^1??;0;29;0;Recruit;1
-Haloss1;67;109;532;Recruit;1
-NakedChick®;86;102;1235;Recruit;1
--;100;84;1457;Recruit;1
 Mariscos;2;4;35;Recruit;1
-Sexo Anal;0;1;-2;Recruit;1
-Fields;36;70;157;Recruit;1
-Illya;0;2;0;Recruit;1
-Glashuts;1;3;9;Recruit;1
+ JERICO;0;1;0;Recruit;1
 Nuevo001;6;34;14;Recruit;1
-~FaTuM~;7;12;94;Recruit;1
-Impo$ter;0;6;-5;Recruit;1
-YelowLobstr;0;1;-5;Recruit;1
-Kom Ol Lee;358;226;5398;Apprentice;1
-ReCuPeRaDoR;35;64;511;Recruit;1
-hideo;0;1;0;Recruit;1
-SPARTAN LOL;35;87;156;Recruit;1
+EL GUAPO 2;9;15;132;Recruit;1
+mustGenshin;10;34;144;Recruit;1
+{L°E°}n@j;90;54;1344;Recruit;1
 ACHTUNG!!;72;36;1191;Recruit;1
-NomadBFG;11;5;165;Recruit;1
-HALO CE 7;7;7;55;Recruit;1
-El Lecheroo;4;4;57;Recruit;1
 NostraFeraT;1;0;34;Recruit;1
-{LºEº}Sero;82;62;531;Recruit;1
-Manny;1;1;15;Recruit;1
-_NITTO_;1;3;15;Recruit;1
-FRITTE²;95;75;1408;Recruit;1
-Mrman499;1;3;15;Recruit;1
-@Chetosss;40;35;685;Recruit;1
-Leonel Game;22;32;140;Recruit;1
-ANSARI;2;0;21;Recruit;1
-Misantrophy;2;0;30;Recruit;1
-Mortz!;5;4;34;Recruit;1
-{L°E°}Atom®;3376;1844;52552;General;4
+pedroo;0;1;0;Recruit;1
+It'sMe;41;35;670;Recruit;1
+FRITTE²;106;93;1567;Recruit;1
+Æ;53;37;775;Recruit;1
+   tHe TiMe;30;30;443;Recruit;1
+pitodeburro;2;12;30;Recruit;1
+Willy~Wonk@;5;3;75;Recruit;1
+anna uwu;18;21;253;Recruit;1
 Reebok Nike;73;98;1066;Recruit;1
-{LºEº}Kimbo;24;21;132;Recruit;1
-)o);2;6;30;Recruit;1
+{LºEº}Kimbo;79;84;1071;Recruit;1
 JEFE VERDE;1;7;15;Recruit;1
 Krisp3;14;9;215;Recruit;1
-VALENTINA;6;9;194;Recruit;1
-Noob4U2Kill;1;1;15;Recruit;1
+R;59;64;872;Recruit;1
 santiagorom;0;29;0;Recruit;1
-kevim;5;0;411;Recruit;1
-LIB-Chalwk;312;396;2172;Recruit;1
 ARONLORD BV;1;10;15;Recruit;1
-~ScoobyJew;305;156;5194;Apprentice;1
-yamal;0;4;0;Recruit;1
-=TKG=VeNoM;1;2;5;Recruit;1
-Mr DickButt;26;40;344;Recruit;1
-Lost;1;3;15;Recruit;1
-Plâyê???wØ®;290;312;4453;Apprentice;1
-Nyan-chan;0;1;0;Recruit;1
-P¥RO;53;96;883;Recruit;1
-{L°E°}zero™;113;72;1653;Recruit;1
-etesech;16;13;106;Recruit;1
-GRIMALDI;39;56;573;Recruit;1
-Migh;156;120;1252;Recruit;1
-exÃ³do;57;37;451;Recruit;1
-Arclite S08;0;1;0;Recruit;1
+Neu001;2;0;35;Recruit;1
+~NukeRussia;4;2;34;Recruit;1
+TU PUTAMAMA;47;54;717;Recruit;1
+wicho;7;17;225;Recruit;1
+Parker;0;1;0;Recruit;1
+jewJitsu;34;24;545;Recruit;1
+Omygod777;2;7;30;Recruit;1
+640x480;0;2;0;Recruit;1
 pabloñ;0;1;0;Recruit;1
 WolfClaws;5;7;67;Recruit;1
-Davichi;0;1;0;Recruit;1
-Andy Pipkin;13;4;192;Recruit;1
-^jTINA^J<3;24;23;138;Recruit;1
-cardanol;1;0;36;Recruit;1
-LIB-Oldi;690;972;10646;Private;1
-{LºEº}Katsu;0;3;0;Recruit;1
-aj_urbano;10;53;51;Recruit;1
-AnLlain;2;9;20;Recruit;1
-Harbinge®;1128;1812;16676;Sergeant;2
-sebi;6;12;54;Recruit;1
-DEvSEb;1;1;12;Recruit;1
-i love YOU;3;0;31;Recruit;1
-no sepo;2;15;35;Recruit;1
-SniikZz¨;4;0;16;Recruit;1
-North;9;10;58;Recruit;1
-Blade;36;32;481;Recruit;1
-Iwax;10;15;258;Recruit;1
-asd;2;0;-40;Recruit;1
-^7H^8l^7DAN;0;5;0;Recruit;1
-Sluggard;0;1;0;Recruit;1
-IRQ¦;15;23;202;Recruit;1
-Fennec[ACI];12;6;340;Recruit;1
-Mr Amigos;0;1;0;Recruit;1
-HitMan;2;7;40;Recruit;1
-DON CHEMA;0;1;-2;Recruit;1
-Hideeki;4;5;60;Recruit;1
-CLIK TORIS;1;0;45;Recruit;1
-Dr Eggman;0;1;22;Recruit;1
-LIB-Jerico;342;260;5368;Apprentice;1
-el cacas;139;273;2058;Recruit;1
-PÕQ~Spectra;86;62;1220;Recruit;1
-arangio;3;14;45;Recruit;1
-[FAST]depri;341;429;5043;Apprentice;1
-LIB-Vegeta;127;146;1994;Recruit;1
-TodoEsAmor;115;89;1765;Recruit;1
-Æ;53;37;775;Recruit;1
-Hell nah;2;0;90;Recruit;1
-LIB-Eddy;703;910;10156;Private;1
-SID;1705;1575;25484;Lieutenant;3
-ZEROCOOL;1;0;34;Recruit;1
-juan;0;2;0;Recruit;1
-Lalo;0;1;0;Recruit;1
-La Mosca;27;24;398;Recruit;1
-PlâyêR=TwØ®;247;313;3666;Apprentice;1
-{?}Nokotan;9;48;47;Recruit;1
-{BK}Ax2'E;876;517;13160;Corporal;1
-Pa?ful??Ana;14;15;199;Recruit;1
-Lt Dan;28;18;408;Recruit;1
-X-Woman;9;6;124;Recruit;1
-Tjibuah_FT;101;182;1359;Recruit;1
-Seeker;16;30;234;Recruit;1
-NEMESIS;17;28;233;Recruit;1
-{LÂ°EÂ°}Fa7aL;1;0;20;Recruit;1
-FUCK-ICE;1;0;18;Recruit;1
-^jTINA<3;29;22;404;Recruit;1
-los angeles;0;6;-51;Recruit;1
-peluches;0;7;0;Recruit;1
-SEXMADREH?O;0;3;0;Recruit;1
-botdiamant;20;16;292;Recruit;1
-LIB-Spirou;510;369;7653;Apprentice;2
-LIB-Maja;1794;1567;27375;Captain;1
-HIAEJHAPO;3;3;45;Recruit;1
-{BK}DiaMaNT;0;46;0;Recruit;1
-12345;34;49;567;Recruit;1
-MATAGAYS;18;23;128;Recruit;1
-MoIogueto;0;2;-4;Recruit;1
-Logan5;5;29;145;Recruit;1
-Pipiee 2;3;8;39;Recruit;1
-zenith;89;127;1244;Recruit;1
-Saboteur;2;4;30;Recruit;1
-stlz;102;44;787;Recruit;1
-Dark;79;124;1145;Recruit;1
-PerroJedé;0;2;0;Recruit;1
-son goku;3;7;45;Recruit;1
-Spartan-11;6;2;87;Recruit;1
-DeafBoy91;2;1;30;Recruit;1
-VeNus;3;1;34;Recruit;1
-ed;126;99;1987;Recruit;1
-FunkerHPC;47;75;683;Recruit;1
-albatross;307;359;5035;Apprentice;1
-THEJ0KER;2;7;30;Recruit;1
-LF MEXICAN;36;58;520;Recruit;1
-sexyPRO;0;4;-5;Recruit;1
-R;59;64;872;Recruit;1
 BURBUJA 007;5;3;75;Recruit;1
-Wild-EyE;334;322;4710;Apprentice;1
-Kazik PL;0;2;0;Recruit;1
+HIDAN;6;10;82;Recruit;1
+!IS!Gamma;0;2;0;Recruit;1
+1mpAcT®;68;51;1064;Recruit;1
+hk_inle;60;111;877;Recruit;1
+enikma;8;27;101;Recruit;1
+SniikZz¨;4;0;16;Recruit;1
+}B);2;4;30;Recruit;1
+nobody;23;33;422;Recruit;1
+no sepo;2;15;35;Recruit;1
+must Halo;2;1;30;Recruit;1
+?;0;1;0;Recruit;1
+Mr Amigos;0;1;0;Recruit;1
+Dr Eggman;0;1;22;Recruit;1
+LIB-Jerico;732;579;11772;Private;1
+-0-;45;41;649;Recruit;1
+???n?ul ?n?;246;143;3838;Apprentice;1
+arangio;3;14;45;Recruit;1
+LIB-Vegeta;127;146;1994;Recruit;1
+NOCTURNO;1;5;15;Recruit;1
+LIB-Eddy;807;1037;11692;Private;1
+SID;5257;4563;80044;General;4
+mumu;8;14;112;Recruit;1
+NO ONE;3;10;22;Recruit;1
+Luis;11;16;167;Recruit;1
+Lt Dan;28;18;408;Recruit;1
+Seeker;16;30;234;Recruit;1
+MEW;32;69;470;Recruit;1
+peluches;0;7;0;Recruit;1
+Arti;166;246;2468;Recruit;1
+Beast04;1;1;15;Recruit;1
+IRQ¦;15;23;202;Recruit;1
+{BK}DiaMaNT;0;46;0;Recruit;1
+a colombian;116;119;1816;Recruit;1
+Logan5;5;29;145;Recruit;1
+zenith;89;127;1244;Recruit;1
+Camilo;0;1;0;Recruit;1
+PerroJedé;0;2;0;Recruit;1
+HALO CE 7;7;7;55;Recruit;1
+THEJ0KER;2;7;30;Recruit;1
+Glashuts;1;3;9;Recruit;1
+Corvette19;1;4;15;Recruit;1
+Wild-EyE;424;393;6117;Apprentice;2
 tin man;1;5;7;Recruit;1
-Fraternity®;8;5;117;Recruit;1
 ^2{BK}Mark;3;6;125;Recruit;1
-FRITTE;233;169;3467;Apprentice;1
-Beatriz;63;98;912;Recruit;1
+jj;3;5;45;Recruit;1
 bebe;1;4;15;Recruit;1
-LIB-Spark;91;184;1382;Recruit;1
-LIB-Cyber;955;1731;14247;Corporal;2
-paxi;324;574;4990;Apprentice;1
-The Mr Frog;0;2;0;Recruit;1
-fraksillo2;205;240;2931;Recruit;1
-King Kong;287;304;4270;Apprentice;1
-HTAED;9;8;132;Recruit;1
+LIB-Spark;866;1520;12840;Private;2
+nj;1;7;15;Recruit;1
+paxi;429;793;6510;Apprentice;2
+Nagi;22;45;305;Recruit;1
 Nathanael;17;31;155;Recruit;1
+cucaconpelo;11;14;162;Recruit;1
+^jTINA<3;29;22;404;Recruit;1
+Diosero;3;8;42;Recruit;1
+yan;12;30;158;Recruit;1
+Plâyê???wØ®;516;462;8083;Apprentice;2
+Destru;26;22;397;Recruit;1
+{L°E°}Atom®;8506;4351;134060;General;4
+Noob4U2Kill;1;1;15;Recruit;1
+Desconocido;1;82;0;Recruit;1
+Fraternity®;8;5;117;Recruit;1
+_Mr Pigeon;38;15;845;Recruit;1
+{LºEº}þig©;1684;2493;25461;Lieutenant;3
+BOLO;5;6;75;Recruit;1
+Pipiee 2;3;8;39;Recruit;1
+GRIMALDI;100;111;1602;Recruit;1
+sebasamin;0;1;0;Recruit;1
+Frank;2;13;20;Recruit;1
+{LºEº}Sero;941;741;13345;Corporal;1
+AA Battery;81;106;1158;Recruit;1
+JERICO;110;76;1657;Recruit;1
+New002;38;24;578;Recruit;1
+Zorro Gris;9;20;121;Recruit;1
+O0O0O;0;1;0;Recruit;1
+Sinkopeso;41;73;713;Recruit;1
+Broomish;12;37;174;Recruit;1
+Cremoux;1;0;44;Recruit;1
+HORUS;300;231;4528;Apprentice;1
+Nobody;0;5;0;Recruit;1
+Anónimo69;0;1;0;Recruit;1
+NomadBFG;11;5;165;Recruit;1
+arti;75;140;1103;Recruit;1
+Beatriz;63;98;912;Recruit;1
+Hellsing;1;5;27;Recruit;1
+Fields;36;70;157;Recruit;1
+Ultramarin;4;7;57;Recruit;1
+~RusoRiz~;235;130;3496;Apprentice;1
+gei;8;36;232;Recruit;1
+BOT evilC;0;7;0;Recruit;1
+Illya;0;2;0;Recruit;1
+@Chetosss;40;35;685;Recruit;1
+Migh;156;120;1252;Recruit;1
+Iwax;10;15;258;Recruit;1
+North;9;10;58;Recruit;1
+12345;35;51;622;Recruit;1
+TodoEsAmor;115;89;1765;Recruit;1
+TheVaett;4;8;60;Recruit;1
+Kom Ol Lee;358;226;5398;Apprentice;1
+La Mosca;27;24;398;Recruit;1
+ShellyHrslf;71;65;1145;Recruit;1
+Riddle;30;10;449;Recruit;1
+Malignus;2;1;30;Recruit;1
+etesech;16;13;106;Recruit;1
+gunther;1;8;0;Recruit;1
+LF MEXICAN;36;58;520;Recruit;1
+USELESS;1;1;20;Recruit;1
+hideo;0;1;0;Recruit;1
+^7H^8l^7DAN;0;5;0;Recruit;1
+michael;0;3;0;Recruit;1
+Hisberg;14;24;184;Recruit;1
+EvilSexyPRO;21;19;315;Recruit;1
+Misantrophy;2;0;30;Recruit;1
+Ledesmita;1;0;18;Recruit;1
+DEvSEb;1;1;12;Recruit;1
+Proxen;22;32;240;Recruit;1
+El Lecheroo;5;8;69;Recruit;1
+boxxy;293;253;4395;Apprentice;1
+fART;8;4;157;Recruit;1
+polla;22;18;314;Recruit;1
+haloce1;1;5;15;Recruit;1
+enindhoven;16;19;218;Recruit;1
+!_Rock4;52;166;831;Recruit;1
+Dz_DiEgO;47;60;690;Recruit;1
+fuck you!;3;4;70;Recruit;1
+MORTO-VIVO;44;75;650;Recruit;1
+Tooth Fairy;38;25;546;Recruit;1
+La Chupitos;43;64;609;Recruit;1
+SEXMADREH?O;0;3;0;Recruit;1
+X-Woman;9;6;124;Recruit;1
+zip;1;0;55;Recruit;1
+NakedChick®;167;201;2506;Recruit;1
+BOT-Tyrna;0;6;0;Recruit;1
+^2??^7?^1??;0;29;0;Recruit;1
+Lina María;175;218;2829;Recruit;1
+AnLlain;2;9;20;Recruit;1
+-;100;84;1457;Recruit;1
+Leonel Game;22;32;140;Recruit;1
+LIB-Sero;0;5;0;Recruit;1
+Fercho;19;35;277;Recruit;1
+BULIN47;39;46;491;Recruit;1
+MATAGAYS;18;23;128;Recruit;1
+LIB- Oldi;3;10;33;Recruit;1
+Mazter 343;7;8;97;Recruit;1
+Lalo;0;1;0;Recruit;1
+«Ak@zâ»;6;14;90;Recruit;1
+FUCK-ICE;1;0;18;Recruit;1
+ReCuPeRaDoR;35;64;511;Recruit;1
+Testing;21;68;434;Recruit;1
+SPARTAN LOL;153;264;2350;Recruit;1
+wjkdnqioqni;86;53;1336;Recruit;1
+(o(;2;3;27;Recruit;1
+Man1;10;13;150;Recruit;1
+david360;1;2;15;Recruit;1
+Ûzühïkô;3;4;36;Recruit;1
+darkhorse;179;208;2811;Recruit;1
+Manny;1;1;15;Recruit;1
+SPAGHET;4;4;57;Recruit;1
+[JO$3] 2 ];7;11;142;Recruit;1
+[FAST]depri;536;658;8048;Apprentice;2
+LIB-Chalwk;312;396;2172;Recruit;1
+OJOdabeast;1;2;15;Recruit;1
+Sebastian;8;15;140;Recruit;1
+lima;2;10;27;Recruit;1
+Mortz!;5;4;34;Recruit;1
+ LIB-Perico;0;7;0;Recruit;1
+Galaxy;2;5;30;Recruit;1
+yamal;0;4;0;Recruit;1
+)o);2;6;30;Recruit;1
+Old Germane;0;1;0;Recruit;1
+Pinochet;15;26;204;Recruit;1
+VALENTINA;6;9;194;Recruit;1
+Windows XP;38;22;586;Recruit;1
+SACA CACAS;7;15;105;Recruit;1
+msalerno®;5;8;56;Recruit;1
+FLoOd_LoRd;15;31;214;Recruit;1
+BOT Perico;2;168;0;Recruit;1
+~ScoobyJew;305;156;5194;Apprentice;1
+Lost;1;3;15;Recruit;1
+=TKG=VeNoM;1;2;5;Recruit;1
+Mr DickButt;26;40;344;Recruit;1
+BlackDog;17;10;240;Recruit;1
+VonRich;3;2;45;Recruit;1
+=puerco=;196;308;2709;Recruit;1
+P¥RO;53;96;883;Recruit;1
+{L°E°}zero™;143;81;2082;Recruit;1
+MataSete;0;2;0;Recruit;1
+{L E }Atom;0;4;0;Recruit;1
+ifree423;1;4;7;Recruit;1
+AceDeltaX;44;27;651;Recruit;1
+Hawkka!o_0;0;5;0;Recruit;1
+BOT Chynna;0;80;0;Recruit;1
+ LIB-Cyber;0;13;0;Recruit;1
+Velix~;2;1;35;Recruit;1
+Andy Pipkin;13;4;192;Recruit;1
+JUJTI;48;21;731;Recruit;1
+{LÂ°EÂ°}Fa7aL;1;0;20;Recruit;1
+LIB-Oldi;2562;3370;39241;Colonel;1
+{LºEº}Katsu;10;27;122;Recruit;1
+^5Grasbrown;9;14;135;Recruit;1
+{L°E°}Louk®;87;65;1302;Recruit;1
+Harbinge®;3841;6013;57489;General;4
 BlackP;2;0;35;Recruit;1
+Átlatl;7;11;139;Recruit;1
+i love YOU;3;0;31;Recruit;1
+Blade;36;32;481;Recruit;1
+aj_urbano;10;53;51;Recruit;1
+JuanDuque;5;13;75;Recruit;1
+PÕQ~Spectra;86;62;1220;Recruit;1
+MEH@dorito;88;35;606;Recruit;1
+Elmejorr;72;127;1176;Recruit;1
+Pa?ful??Ana;14;15;199;Recruit;1
+Sluggard;0;1;0;Recruit;1
+=DG=Morgan;47;59;738;Recruit;1
+ANSARI;2;0;21;Recruit;1
+Maury;0;1;0;Recruit;1
+Spartan-11;6;2;87;Recruit;1
+~ShAloM~;111;44;1913;Recruit;1
+Hideeki;4;5;60;Recruit;1
+ban me;4;6;60;Recruit;1
+HitMan;2;7;40;Recruit;1
+sebi;6;12;54;Recruit;1
+el cacas;197;361;2943;Recruit;1
+~BombsAway~;33;11;497;Recruit;1
+dhsawyers;1;12;15;Recruit;1
+Im2gd4uFU;195;94;3063;Apprentice;1
+{BK}Ax2'E;1555;885;23580;Lieutenant;1
+SOLIS;696;1137;10608;Private;1
+BOT JERICO;0;6;0;Recruit;1
+Hell nah;2;0;90;Recruit;1
+Arclite S08;0;1;0;Recruit;1
+Hitman;66;95;983;Recruit;1
+ZEROCOOL;1;0;34;Recruit;1
+kevim;5;0;411;Recruit;1
+marrano;9;14;132;Recruit;1
+P!ST0LER0;4;4;54;Recruit;1
+PlâyêR=TwØ®;247;313;3666;Apprentice;1
+^jTINA^J<3;24;23;138;Recruit;1
+King Kong;637;736;9468;Private;1
+HOGS;0;2;0;Recruit;1
+~ÐãNg£®™;4;8;60;Recruit;1
+88d;3;16;42;Recruit;1
+Tjibuah_FT;101;182;1359;Recruit;1
+Tu Madre;9;17;141;Recruit;1
+NEMESIS;53;66;768;Recruit;1
+LIB-Perico;7253;9156;115565;General;4
+Fennec[ACI];12;6;340;Recruit;1
+fraksillo2;286;431;4003;Apprentice;1
+ccckitten;2;9;64;Recruit;1
+ReMaerD;233;97;3461;Apprentice;1
+FRITTE;233;169;3467;Apprentice;1
+botdiamant;20;16;292;Recruit;1
+LIB-Spirou;514;381;7662;Apprentice;2
+LIB-Maja;1940;1735;29625;Captain;3
+HIAEJHAPO;3;3;45;Recruit;1
+{?}Nokotan;9;48;47;Recruit;1
+cardanol;1;0;36;Recruit;1
+Jacino BR;0;38;0;Recruit;1
+JustMe;0;31;0;Recruit;1
+[ x3RR0R ];61;69;934;Recruit;1
+Jugroven;43;67;745;Recruit;1
+ToMmy;72;68;1115;Recruit;1
+Aguevardo;32;44;438;Recruit;1
+Kazik PL;0;2;0;Recruit;1
+Dark;79;124;1145;Recruit;1
+Mrman499;1;3;15;Recruit;1
+exÃ³do;57;37;451;Recruit;1
+albatross;756;955;12170;Private;2
+DeafBoy91;2;1;30;Recruit;1
+VeNus;3;5;34;Recruit;1
+ed;126;99;1987;Recruit;1
+LANZA;2;10;62;Recruit;1
+Davichi;0;1;0;Recruit;1
+TONYMAX2001;8;43;88;Recruit;1
+~FaTuM~;7;12;94;Recruit;1
+CaptCaveman;8;5;120;Recruit;1
+2ezque;0;1;0;Recruit;1
+Nyan-chan;0;1;0;Recruit;1
+The Mr Frog;0;2;0;Recruit;1
+ñc_Uber!!;24;62;334;Recruit;1
+hssud;131;114;1962;Recruit;1
+gato;2;10;22;Recruit;1
+stlz;102;44;787;Recruit;1
+TORPE;560;305;8620;Apprentice;2
+ELROLO_HPC;17;45;249;Recruit;1
+noobi;848;808;12932;Private;2
+Hisspyr;0;1;0;Recruit;1
+LIB-Cyber;2166;3538;32904;Major;2
+_NITTO_;1;3;15;Recruit;1
+7005-T6;51;67;760;Recruit;1
+juan;0;2;0;Recruit;1
+R-Fiyer;13;22;141;Recruit;1
+HTAED;9;8;132;Recruit;1
+LIB-evilC;0;22;0;Recruit;1
+Jokerº;1;0;20;Recruit;1
